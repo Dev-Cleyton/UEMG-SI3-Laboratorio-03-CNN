@@ -337,9 +337,12 @@ Erros: 186/10000 (1.86%)
 ## 📂 Estrutura atual do repositório
 
 ```text
+
 UEMG-SI3-Laboratorio-03-CNN/
+│
 ├── notebooks/
 │   └── Laboratorio_3_SI3_V2_Colab.ipynb
+│
 ├── resultados/
 │   ├── acuracia.png
 │   ├── perda.png
@@ -348,8 +351,15 @@ UEMG-SI3-Laboratorio-03-CNN/
 │   ├── distribuicao_classes.csv
 │   ├── matriz_confusao.csv
 │   └── metricas.json
+│
+├── src/
+│   └── Laboratorio_3_SI3_V2.py
+│
+├── Relatorio_Laboratorio_3_SI3.pdf
+├── Relatorio_Laboratorio_3_SI3_Overleaf.zip
 ├── .gitignore
 └── README.md
+
 ```
 
 ## 🚀 Como executar
@@ -362,6 +372,25 @@ UEMG-SI3-Laboratorio-03-CNN/
 4. Clique em Executar tudo.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Dev-Cleyton/UEMG-SI3-Laboratorio-03-CNN/blob/main/notebooks/Laboratorio_3_SI3_V2_Colab.ipynb)
+
+
+## 📑 Documentação acadêmica
+
+O relatório técnico apresenta a fundamentação teórica,
+metodologia, desenvolvimento, resultados experimentais,
+análise de desempenho e conclusão das atividades realizadas.
+
+| Documento | Acesso |
+|---|---|
+| Relatório acadêmico completo (PDF) | [Visualizar relatório](Relatorio_Laboratorio_3_SI3.pdf) |
+| Projeto LaTeX editável | [Baixar projeto Overleaf](Relatorio_Laboratorio_3_SI3_Overleaf.zip) |
+| Notebook experimental | [Visualizar notebook](notebooks/Laboratorio_3_SI3_V2_Colab.ipynb) |
+| Código-fonte Python | [Visualizar código](src/Laboratorio_3_SI3_V2.py) |
+
+O relatório foi desenvolvido em LaTeX e os experimentos
+foram executados no Google Colab, garantindo documentação
+e rastreabilidade dos resultados obtidos.
+
 
 ### Clonar o repositório
 
