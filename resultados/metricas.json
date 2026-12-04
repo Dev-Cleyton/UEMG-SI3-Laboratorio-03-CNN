@@ -1,0 +1,13 @@
+{
+  "fonte": "Capturas de tela da execução no Google Colab; transcrição conferida",
+  "tensorflow": "2.21.0",
+  "treino": 48000,
+  "validacao": 12000,
+  "teste": 10000,
+  "epocas": 5,
+  "parametros": 54410,
+  "test_accuracy": 0.9814,
+  "test_loss": 0.060357,
+  "acertos": 9814,
+  "erros": 186
+}
