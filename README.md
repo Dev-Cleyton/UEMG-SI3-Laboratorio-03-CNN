@@ -238,6 +238,50 @@ flowchart TD
 | 8 | 97,95% |
 | 9 | 95,74% |
 
+
+### Visualização dos resultados experimentais
+
+#### Evolução da acurácia
+
+<p align="center">
+  <img src="resultados/acuracia.png" width="850" alt="Evolução da acurácia">
+</p>
+
+A evolução da acurácia demonstra o aprendizado progressivo da CNN,
+atingindo 98,74% no treinamento e 97,98% na validação.
+
+#### Evolução da função de perda (Loss)
+
+<p align="center">
+  <img src="resultados/perda.png" width="850" alt="Evolução da função de perda">
+</p>
+
+A redução da função de perda ao longo das cinco épocas evidencia
+a evolução do processo de aprendizagem da rede neural.
+
+#### Matriz de confusão
+
+<p align="center">
+  <img src="resultados/matriz.png" width="650" alt="Matriz de confusão MNIST">
+</p>
+
+O modelo classificou corretamente 9.814 das 10.000 imagens
+do conjunto de teste independente, alcançando uma acurácia
+de 98,14% e uma taxa de erro de 1,86%.
+
+### Dados experimentais
+
+Os resultados numéricos estão disponíveis para consulta,
+auditoria e reprodução das análises.
+
+| Arquivo | Descrição |
+|---|---|
+| [Histórico de treinamento](resultados/historico_treinamento.csv) | Acurácia e perda por época |
+| [Distribuição das classes](resultados/distribuicao_classes.csv) | Separação estratificada dos dados |
+| [Matriz de confusão](resultados/matriz_confusao.csv) | Resultados por classe |
+| [Métricas experimentais](resultados/metricas.json) | Indicadores finais do modelo |
+
+
 ### Análise dos resultados
 
 - Redução progressiva da função de perda.
@@ -296,6 +340,14 @@ Erros: 186/10000 (1.86%)
 UEMG-SI3-Laboratorio-03-CNN/
 ├── notebooks/
 │   └── Laboratorio_3_SI3_V2_Colab.ipynb
+├── resultados/
+│   ├── acuracia.png
+│   ├── perda.png
+│   ├── matriz.png
+│   ├── historico_treinamento.csv
+│   ├── distribuicao_classes.csv
+│   ├── matriz_confusao.csv
+│   └── metricas.json
 ├── .gitignore
 └── README.md
 ```
